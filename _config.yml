@@ -7,7 +7,7 @@ first_name: Seong-Joon
 middle_name:
 last_name: Park
 contact_note: >
-  Staff Engineer at Samsung Electronics.
+  Postdoctoral Research Associate at Stony Brook University.
 description: > # the ">" symbol means to ignore newlines until "footer_text:"
   Personal academic website of Seong-Joon Park. Research in channel coding, machine learning, and quantum information.
 footer_text: >
@@ -97,9 +97,9 @@ al_folio:
 navbar_fixed: true
 footer_fixed: true
 search_enabled: false
-socials_in_search: true
-posts_in_search: true
-bib_search: true
+socials_in_search: false
+posts_in_search: false
+bib_search: false
 
 # Dimensions
 max_width: 930px

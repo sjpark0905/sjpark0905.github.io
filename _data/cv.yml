@@ -1,8 +1,8 @@
 cv:
   name: Seong-Joon Park
-  label: Staff Engineer
-  email: joonpark2247@gmail.com
-  location: Seoul, South Korea
+  label: Postdoctoral Research Associate
+  email: seong-joon.park@stonybrook.edu
+  location: Stony Brook, NY, USA
   image: ""
   # summary: Researcher and engineer working on channel coding, error-correcting codes, machine learning, and quantum information theory.
 
@@ -15,14 +15,23 @@ cv:
 
   sections:
     Experience:
+      - company: Stony Brook University
+        position: Postdoctoral Research Associate
+        location: Stony Brook, NY, USA
+        start_date: 2026-12
+        end_date: present
+        summary: AI Innovation Institute (AI3), mentored by Prof. Lav R. Varshney
+        highlights:
+          - Research on neural network-based decoders for quantum error correction (QEC).
+
       - company: Samsung Electronics Co., Ltd.
         position: Staff Engineer
         location: South Korea
         start_date: 2025-03
-        end_date: present
+        end_date: 2026-12
         summary: NAND Flash Controller Team, Memory Division, Device Solutions
         highlights:
-          - Develop and optimize transformer-based forward error correction algorithms for NAND flash memory controllers.
+          - Developed and optimized transformer-based forward error correction algorithms for NAND flash memory controllers.
 
       - company: Pohang University of Science and Technology (POSTECH)
         position: Postdoctoral Research Associate
@@ -77,7 +86,7 @@ cv:
 
       - title: BK21 Postdoctoral Fellowship
         date: 2024-03
-        awarder: Korea Research Foundation
+        awarder: National Research Foundation of Korea
         summary: Mar. 2024 – Feb. 2025
 
       - title: Silver Prize
@@ -129,7 +138,7 @@ cv:
     Skills:
       - name: Programming
         icon: fa-solid fa-code
-        keywords: "Python, PyTorch, TensorFlow, MATLAB, C++"
+        keywords: "Python, PyTorch, TensorFlow, CUDA, MATLAB, C++"
 
       - name: Research
         icon: fa-solid fa-flask

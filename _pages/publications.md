@@ -1,13 +1,20 @@
 ---
 layout: page
 permalink: /publications/
-title: publications
+title: Publications
 description:
 nav: true
 nav_order: 2
 ---
 
 <style>
+  /* Hide Ctrl+K search button */
+  .nav-item:has(#search-toggle),
+  #search-toggle,
+  ninja-keys {
+    display: none !important;
+  }
+
   /* Preprints와 Publications 섹션 사이 간격 */
   .publications-section + .publications-section {
     margin-top: 3.5rem;

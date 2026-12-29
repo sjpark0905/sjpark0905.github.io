@@ -1,15 +1,15 @@
 ---
 layout: about
-title: about
+title: About
 permalink: /
-subtitle: Staff Engineer at Samsung Electronics
+subtitle: Postdoctoral Research Associate at Stony Brook University
 
 profile:
   align: right
   image: profile.png
   image_circular: false
   more_info: >
-    <p>Seoul, South Korea</p>
+    <p>Stony Brook, NY, USA</p>
 
 selected_papers: true
 social: true
@@ -24,6 +24,19 @@ latest_posts:
 ---
 
 <style>
+  /* Hide Ctrl+K search button */
+  .nav-item:has(#search-toggle),
+  #search-toggle,
+  ninja-keys {
+    display: none !important;
+  }
+
+  /* Capitalize section headings (News, Selected Publications) */
+  .post h2 a[href="/news/"],
+  .post h2 a[href="/publications/"] {
+    text-transform: capitalize;
+  }
+
   /* 일반 글자는 현재 테마 색상을 사용 */
   .about-introduction {
     color: inherit;
@@ -64,6 +77,10 @@ latest_posts:
 
 <div class="about-introduction">
   <p>
+    <a href="mailto:seong-joon.park@stonybrook.edu">
+      seong-joon.park@stonybrook.edu
+    </a>
+    &nbsp;|&nbsp;
     <a href="mailto:joonpark2247@gmail.com">
       joonpark2247@gmail.com
     </a>
@@ -72,11 +89,19 @@ latest_posts:
   <p>
     Hi, I’m
     <span class="name-highlight">Seong-Joon Park</span>,
-    a Staff Engineer at Samsung Electronics. I was a Postdoctoral Researcher in
+    a Postdoctoral Research Associate in the AI Innovation Institute (AI3) at
+    <a href="https://www.stonybrook.edu/">
+      Stony Brook University
+    </a>,
+    hosted by Prof.
+    <a href="https://ai.stonybrook.edu/people/faculty/lav-r-varshney">
+      Lav R. Varshney
+    </a>.
+    Previously, I was a Staff Engineer at Samsung Electronics and a Postdoctoral Researcher in
     the Institute of Artificial Intelligence at
     <a href="https://www.postech.ac.kr/eng/">
       Pohang University of Science and Technology (POSTECH)
-    </a>
+    </a>,
     hosted by Prof.
     <a href="https://iil.postech.ac.kr/people">
       Yongjune Kim
@@ -108,6 +133,13 @@ latest_posts:
     document.querySelectorAll('.publications .links a').forEach(function (link) {
       if (link.textContent.trim() === 'HTML') {
         link.textContent = 'Paper';
+      }
+    });
+    document.querySelectorAll('.post h2 a').forEach(function (link) {
+      if (link.textContent.trim() === 'news') {
+        link.textContent = 'News';
+      } else if (link.textContent.trim() === 'selected publications') {
+        link.textContent = 'Selected Publications';
       }
     });
   });
