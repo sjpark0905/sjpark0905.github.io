@@ -636,7 +636,15 @@
     color: #fff !important;
   }
 
-</style> <div class="periodical"> <em style="color: #1976d2;">Bioinformatics</em> , 2021 </div> <div class="periodical"> </div> <div class="links"> <a href="https://academic.oup.com/bioinformatics/article-abstract/37/19/3136/6255306" class="btn btn-sm z-depth-0" role="button" rel="external nofollow noopener" target="_blank">HTML</a> </div> </div> </div> </li></ol> </section> </div> </article> </div> </div> <footer class="fixed-bottom" role="contentinfo"> <div class="container mt-0"> © Copyright 2026 Seong-Joon Park. Powered by <a href="https://jekyllrb.com/" target="_blank" rel="external nofollow noopener">Jekyll</a> with <a href="https://github.com/alshedivat/al-folio" rel="external nofollow noopener" target="_blank">al-folio</a> theme. Hosted by <a href="https://pages.github.com/" target="_blank" rel="external nofollow noopener">GitHub Pages</a>. </div> </footer> <script>
+</style> <div class="periodical"> <em style="color: #1976d2;">Bioinformatics</em> , 2021 </div> <div class="periodical"> </div> <div class="links"> <a href="https://academic.oup.com/bioinformatics/article-abstract/37/19/3136/6255306" class="btn btn-sm z-depth-0" role="button" rel="external nofollow noopener" target="_blank">HTML</a> </div> </div> </div> </li></ol> </section> </div> <script>
+  document.addEventListener('DOMContentLoaded', function () {
+    document.querySelectorAll('.publications .links a').forEach(function (link) {
+      if (link.textContent.trim() === 'HTML') {
+        link.textContent = 'Papers';
+      }
+    });
+  });
+</script> </article> </div> </div> <footer class="fixed-bottom" role="contentinfo"> <div class="container mt-0"> © Copyright 2026 Seong-Joon Park. Powered by <a href="https://jekyllrb.com/" target="_blank" rel="external nofollow noopener">Jekyll</a> with <a href="https://github.com/alshedivat/al-folio" rel="external nofollow noopener" target="_blank">al-folio</a> theme. Hosted by <a href="https://pages.github.com/" target="_blank" rel="external nofollow noopener">GitHub Pages</a>. </div> </footer> <script>
   window.alFolio = {
     compatBootstrap: false
   };
