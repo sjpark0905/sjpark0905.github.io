@@ -132,7 +132,7 @@ latest_posts:
   document.addEventListener('DOMContentLoaded', function () {
     document.querySelectorAll('.publications .links a').forEach(function (link) {
       if (link.textContent.trim() === 'HTML') {
-        link.textContent = 'Paper';
+        link.textContent = 'Papers';
       }
     });
     document.querySelectorAll('.post h2 a').forEach(function (link) {

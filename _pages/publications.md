@@ -46,9 +46,19 @@ nav_order: 2
     {% bibliography --query @unpublished %}
   </section>
 
-  <section class="publications-section">
+    <section class="publications-section">
     <h2>Publications</h2>
 
     {% bibliography --query @inproceedings || @incollection || @article %}
   </section>
 </div>
+
+<script>
+  document.addEventListener('DOMContentLoaded', function () {
+    document.querySelectorAll('.publications .links a').forEach(function (link) {
+      if (link.textContent.trim() === 'HTML') {
+        link.textContent = 'Papers';
+      }
+    });
+  });
+</script>
