@@ -209,9 +209,9 @@ nav_order: 2
     flex: none;
     padding: 0;
   }
-  .post .publications .title {
+  .post .publications ol.bibliography .title {
     font-size: 1.02rem;
-    font-weight: 700;
+    font-weight: 700 !important;
     line-height: 1.35;
     color: var(--sb-heading);
   }
