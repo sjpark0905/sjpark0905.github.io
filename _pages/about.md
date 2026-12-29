@@ -269,6 +269,9 @@ latest_posts:
     color: var(--sb-crimson);
     margin-top: 2px;
   }
+  .post .publications .publication-award-item + .publication-award-item {
+    margin-top: 2px;
+  }
   .post .publications .publication-award i {
     margin-right: 0.35rem;
   }
@@ -336,10 +339,15 @@ latest_posts:
     font-size: 1.02rem;
     line-height: 1.66;
     color: var(--sb-body);
+    /* Keep the whole intro in the text column beside the 196px photo (+44px gap) */
+    padding-right: 240px;
   }
   .post .about-introduction p {
     margin: 0 0 1.05rem;
     color: var(--sb-body);
+  }
+  .post .about-introduction .about-interests {
+    margin: 0 0 0.5rem;
   }
   .post .about-introduction a {
     color: inherit !important;
@@ -355,6 +363,7 @@ latest_posts:
   }
   .post .about-introduction .about-emails a {
     color: var(--sb-crimson) !important;
+    font-weight: 600;
   }
   .post .about-introduction .about-emails .sep {
     color: var(--sb-faint);
@@ -364,13 +373,14 @@ latest_posts:
     display: flex;
     flex-wrap: wrap;
     gap: 2rem;
-    margin: 1.5rem 0 0;
-    padding-top: 0.7rem;
+    margin: 0.3rem 0 0;
+    padding-top: 0.55rem;
     border-top: 1px solid var(--sb-hairline);
     font-size: 0.92rem;
   }
   .post .about-introduction .about-links a {
     color: var(--sb-crimson) !important;
+    font-weight: 600;
   }
 
   @media (max-width: 700px) {
@@ -378,6 +388,9 @@ latest_posts:
       float: none !important;
       width: 160px;
       margin: 0 auto 1rem;
+    }
+    .post .about-introduction {
+      padding-right: 0;
     }
     .post .profile .more-info {
       text-align: center;
@@ -401,7 +414,7 @@ latest_posts:
     Researcher at POSTECH, and received my Ph.D. from Seoul National University.
   </p>
 
-  <p>
+  <p class="about-interests">
     My research interests include quantum and classical error correction, coding
     and information theory, and AI-driven decoding.
   </p>

@@ -245,6 +245,9 @@ nav_order: 2
     color: var(--sb-crimson);
     margin-top: 2px;
   }
+  .post .publications .publication-award-item + .publication-award-item {
+    margin-top: 2px;
+  }
   .post .publications .publication-award i {
     margin-right: 0.35rem;
   }

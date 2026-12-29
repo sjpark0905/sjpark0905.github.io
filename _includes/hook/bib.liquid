@@ -1,7 +1,12 @@
 {% if entry.award_text %}
   <div class="publication-award">
-    <i class="fa-solid fa-award" aria-hidden="true"></i>
-    <span>{{ entry.award_text }}</span>
+    {% assign award_items = entry.award_text | split: ';' %}
+    {% for item in award_items %}
+      <div class="publication-award-item">
+        <i class="fa-solid fa-award" aria-hidden="true"></i>
+        <span>{{ item | strip }}</span>
+      </div>
+    {% endfor %}
   </div>
   <script>
     (() => {

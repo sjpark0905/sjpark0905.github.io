@@ -263,7 +263,7 @@ description: Curriculum Vitae of Seong-Joon Park
   }
 
   .custom-cv .cv-role {
-    font-size: 1.1rem;
+    font-size: 1.06rem; /* match .cv-contact-name (Seong-Joon Park) */
     font-weight: 700;
     color: var(--sb-heading);
     margin: 0 0 0.15rem;
