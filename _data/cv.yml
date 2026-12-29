@@ -1,6 +1,6 @@
 cv:
   name: Seong-Joon Park
-  label: Postdoctoral Research Associate
+  label: Postdoctoral Associate
   email: seong-joon.park@stonybrook.edu
   location: Stony Brook, NY, USA
   image: ""
@@ -16,7 +16,7 @@ cv:
   sections:
     Experience:
       - company: Stony Brook University
-        position: Postdoctoral Research Associate
+        position: Postdoctoral Associate
         location: Stony Brook, NY, USA
         start_date: 2026-12
         end_date: present
@@ -34,7 +34,7 @@ cv:
           - Developed and optimized transformer-based forward error correction algorithms for NAND flash memory controllers.
 
       - company: Pohang University of Science and Technology (POSTECH)
-        position: Postdoctoral Research Associate
+        position: Postdoctoral Researcher
         location: Pohang, South Korea
         start_date: 2024-03
         end_date: 2025-02
@@ -56,12 +56,6 @@ cv:
         end_date: 2024-02
         highlights:
           - "Supervisor: Prof. Jong-Seon No"
-
-      - institution: Seoul National University
-        location: Seoul, South Korea
-        area: Electrical and Computer Engineering
-        studyType: M.S.
-        end_date: 2020-09
 
       - institution: Sogang University
         location: Seoul, South Korea
